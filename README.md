@@ -1,6 +1,6 @@
 # cWAKE - cross-platform C library
 
-cWAKE is simple implementation of the cross-platform C library of the WAKE protocol.
+cWAKE is simple implementation of the cross-platform C library of the WAKE-like protocol.
 
 features:
 
